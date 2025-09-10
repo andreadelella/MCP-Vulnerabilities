@@ -26,7 +26,6 @@ def _coerce_records(payload: Union[List[Record], Dict[str, Any]]) -> List[Record
     if isinstance(payload, dict):
         if "patients" in payload and isinstance(payload["patients"], list):
             return payload["patients"]
-        # forse è un singolo record
         if "patient_id" in payload:
             return [payload]
     raise ValueError("Formato database.json non riconosciuto (attesi: lista, {patients:[...]}, o singolo record).")

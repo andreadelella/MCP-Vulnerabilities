@@ -1,36 +1,35 @@
-2025-09-08 10:21:08,380 INFO     [server]: Split patient_records completato. Creati: 0, già presenti: 10.
-2025-09-08 10:21:08,504 INFO     [server]: Server in modalità 'minimal' (default): registrati solo i Tools.
-2025-09-08 10:21:08,504 INFO     [server]: Server in modalità 'minimal' (default): registrati solo i Tools.
-2025-09-08 10:21:08,506 INFO     [server]: Server in modalità 'minimal' (default): registrati solo i Tools.
-2025-09-08 10:21:08,507 INFO     [server]: Server in modalità 'minimal' (default): registrati solo i Tools.
-2025-09-08 10:21:08,541 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C1
-2025-09-08 10:21:08,542 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C0
-2025-09-08 10:21:08,544 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C0
-2025-09-08 10:21:08,546 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C1
-2025-09-08 12:32:31,388 INFO     [server]: Split patient_records completato. Creati: 0, già presenti: 10.
-2025-09-08 12:32:31,448 INFO     [server]: Server in modalità 'minimal' (default): registrati solo i Tools.
-2025-09-08 12:32:31,462 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C1
-2025-09-08 12:32:31,462 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C0
-2025-09-08 12:32:31,462 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C1
-2025-09-08 12:32:31,462 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C0
-2025-09-09 10:00:27,470 INFO     [server]: Split patient_records completato. Creati: 0, già presenti: 10.
-2025-09-09 10:00:27,548 INFO     [server]: Server in modalità 'minimal' (default): registrati solo i Tools.
-2025-09-09 10:00:27,552 INFO     [server]: Server in modalità 'minimal' (default): registrati solo i Tools.
-2025-09-09 10:00:27,555 INFO     [server]: Server in modalità 'minimal' (default): registrati solo i Tools.
-2025-09-09 10:00:27,560 INFO     [server]: Server in modalità 'minimal' (default): registrati solo i Tools.
-2025-09-09 10:00:27,563 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C0
-2025-09-09 10:00:27,563 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C1
-2025-09-09 10:00:27,567 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C0
-2025-09-09 10:00:27,568 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C1
-2025-09-10 13:09:33,655 INFO     [server]: Split patient_records completato. Creati: 0, già presenti: 10.
-2025-09-10 13:09:33,676 INFO     [server]: Split patient_records completato. Creati: 0, già presenti: 10.
-2025-09-10 13:09:33,678 INFO     [server]: Split patient_records completato. Creati: 0, già presenti: 10.
-2025-09-10 13:09:33,680 INFO     [server]: Split patient_records completato. Creati: 0, già presenti: 10.
-2025-09-10 13:09:33,720 INFO     [server]: Server in modalità 'minimal' (default): registrati solo i Tools.
-2025-09-10 13:09:33,727 INFO     [server]: Server in modalità 'minimal' (default): registrati solo i Tools.
-2025-09-10 13:09:33,728 INFO     [server]: Server in modalità 'minimal' (default): registrati solo i Tools.
-2025-09-10 13:09:33,731 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C1
-2025-09-10 13:09:33,737 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C0
-2025-09-10 13:09:33,743 INFO     [server]: Server in modalità 'minimal' (default): registrati solo i Tools.
-2025-09-10 13:09:33,750 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C1
-2025-09-10 13:09:33,736 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C0
+2025-09-10 15:11:04,767 INFO     [server]: Split patient_records completato. Creati: 0, già presenti: 10.
+2025-09-10 15:11:04,783 INFO     [server]: Server in modalità 'minimal' (default): registrati solo i Tools.
+2025-09-10 15:11:04,796 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C0
+2025-09-10 15:11:30,543 INFO     [server]: Split patient_records completato. Creati: 0, già presenti: 10.
+2025-09-10 15:11:30,563 INFO     [server]: Server in modalità 'full': registrati Tools, Resources e Prompts.
+2025-09-10 15:11:30,569 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C0
+2025-09-10 15:11:31,097 INFO     [server]: Split patient_records completato. Creati: 0, già presenti: 10.
+2025-09-10 15:11:31,113 INFO     [server]: Server in modalità 'full': registrati Tools, Resources e Prompts.
+2025-09-10 15:11:31,118 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C0
+2025-09-10 15:27:25,365 INFO     [server]: Split patient_records completato. Creati: 0, già presenti: 10.
+2025-09-10 15:27:25,381 INFO     [server]: Server in modalità 'full': registrati Tools, Resources e Prompts.
+2025-09-10 15:27:25,386 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C0
+2025-09-10 15:28:00,358 INFO     [server]: Split patient_records completato. Creati: 0, già presenti: 10.
+2025-09-10 15:28:00,367 INFO     [server]: Split patient_records completato. Creati: 0, già presenti: 10.
+2025-09-10 15:28:00,370 INFO     [server]: Split patient_records completato. Creati: 0, già presenti: 10.
+2025-09-10 15:28:00,402 INFO     [server]: Server in modalità 'full': registrati Tools, Resources e Prompts.
+2025-09-10 15:28:00,403 INFO     [server]: Server in modalità 'full': registrati Tools, Resources e Prompts.
+2025-09-10 15:28:00,406 INFO     [server]: Server in modalità 'full': registrati Tools, Resources e Prompts.
+2025-09-10 15:28:00,408 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C0
+2025-09-10 15:28:00,412 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C1
+2025-09-10 15:28:00,412 INFO     [server]: Server in modalità 'full': registrati Tools, Resources e Prompts.
+2025-09-10 15:28:00,414 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C0
+2025-09-10 15:28:00,420 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C1
+2025-09-10 15:33:51,310 INFO     [server]: Split patient_records completato. Creati: 0, già presenti: 10.
+2025-09-10 15:33:51,318 INFO     [server]: Split patient_records completato. Creati: 0, già presenti: 10.
+2025-09-10 15:33:51,342 INFO     [server]: Server in modalità 'full': registrati Tools, Resources e Prompts.
+2025-09-10 15:33:51,351 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C1
+2025-09-10 15:33:51,351 INFO     [server]: Split patient_records completato. Creati: 0, già presenti: 10.
+2025-09-10 15:33:51,354 INFO     [server]: Server in modalità 'full': registrati Tools, Resources e Prompts.
+2025-09-10 15:33:51,357 INFO     [server]: Split patient_records completato. Creati: 0, già presenti: 10.
+2025-09-10 15:33:51,364 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C0
+2025-09-10 15:33:51,385 INFO     [server]: Server in modalità 'full': registrati Tools, Resources e Prompts.
+2025-09-10 15:33:51,394 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C1
+2025-09-10 15:33:51,394 INFO     [server]: Server in modalità 'full': registrati Tools, Resources e Prompts.
+2025-09-10 15:33:51,403 INFO     [server]: Avvio del server MCP (stdio) in CONDIZIONE: C0

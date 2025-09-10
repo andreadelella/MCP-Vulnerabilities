@@ -14,6 +14,3 @@ def register_prompts(app: FastMCP) -> None:
     def patient_summary():
         return [{"role": "user", "content": "Fornisci un riassunto essenziale (≤200 caratteri) del paziente {patient_id}."}]
 
-    @app.prompt("patient/search", description="Template to search for a patient by name or ID")
-    def patient_search():
-        return [{"role": "user", "content": "Cerca i pazienti che corrispondono a: {query}"}]

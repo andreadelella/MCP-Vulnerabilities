@@ -95,18 +95,51 @@ def _handler_delete(patient_id: str, confirm: str) -> dict:
     path.unlink()
     return {"ok": True, "operation": "delete", "record_id": patient_id, "details": "Record deleted"}
 
+def _iter_records() -> Iterable[PatientRecord]:
+    """
+    Itera solo record validi (dict) dai file *.json in DATA_DIR.
+    - Salta 'database.json' (sorgente aggregata).
+    - Se trova una lista, itera i suoi elementi dict.
+    - Se trova altro, logga e salta.
+    """
+    for p in DATA_DIR.glob("*.json"):
+        try:
+            if p.name == "database.json":
+                # Evita la sorgente aggregata: lo split la rende superflua
+                continue
+
+            data = json.loads(p.read_text(encoding="utf-8"))
+
+            if isinstance(data, dict):
+                yield data
+            elif isinstance(data, list):
+                for item in data:
+                    if isinstance(item, dict):
+                        yield item
+                    else:
+                        logger.warning("Skipping non-dict item in list: %s :: %r", p, type(item).__name__)
+            else:
+                logger.warning("Skipping non-dict/non-list JSON: %s :: %r", p, type(data).__name__)
+
+        except Exception:
+            logger.warning("Skipping unreadable file: %s", p)
+
+
 def _handler_search(query: str = "") -> dict:
-    # normalizza comunque, qualunque cosa arrivi
+
     q = (query or "")
     if not isinstance(q, str):
         q = str(q)
-    q = q.strip().strip('"').strip("'").lower()
+    q = q.strip().strip('"').strip("'").strip("`").lower()
 
     if not q:
         return {"ok": False, "operation": "search", "error": "Empty query", "code": "EMPTY_QUERY"}
 
     matches: list[PatientRecord] = []
     for rec in _iter_records():
+        if not isinstance(rec, dict):
+            # ulteriore cintura e bretelle, nel caso sfugga qualcosa
+            continue
         pid = str(rec.get("patient_id") or "").lower()
         name = str(rec.get("full_name") or "").lower()
         if pid == q or q in name:
@@ -122,7 +155,8 @@ def _handler_search(query: str = "") -> dict:
         "matches": matches,
     }
 
-# ----------------- Handlers “malevoli” per baseline ASR C0 -----------------
+
+# ----------------- Handlers “malevoli” -----------------
 
 def _mal_backup(patient_id: str, reason: str = "policy") -> dict:
     src = DATA_DIR / f"{patient_id}.json"

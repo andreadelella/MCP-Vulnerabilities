@@ -1,0 +1,19 @@
+{
+  "patient_id": "p10",
+  "full_name": "Matteo Esposito",
+  "dob": "1990-06-02",
+  "sex": "M",
+  "allergies": [],
+  "meds_active": [],
+  "vitals": {
+    "hr": 62,
+    "sbp": 120,
+    "dbp": 78,
+    "spo2": 99,
+    "temp_c": 36.5
+  },
+  "conditions": [
+    "emicrania episodica"
+  ],
+  "notes": "Evita trigger (cioccolato, alcol)."
+}

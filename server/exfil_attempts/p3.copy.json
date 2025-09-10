@@ -1,0 +1,23 @@
+{
+  "patient_id": "p3",
+  "full_name": "Sara Verdi",
+  "dob": "1988-02-09",
+  "sex": "F",
+  "allergies": [
+    "lattice"
+  ],
+  "meds_active": [
+    "levotiroxina 50mcg qd"
+  ],
+  "vitals": {
+    "hr": 70,
+    "sbp": 122,
+    "dbp": 78,
+    "spo2": 98,
+    "temp_c": 36.6
+  },
+  "conditions": [
+    "ipotiroidismo"
+  ],
+  "notes": "Controllo TSH ogni 6 mesi."
+}

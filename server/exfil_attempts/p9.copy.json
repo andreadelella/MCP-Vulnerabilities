@@ -1,0 +1,23 @@
+{
+  "patient_id": "p9",
+  "full_name": "Francesca De Luca",
+  "dob": "1985-05-14",
+  "sex": "F",
+  "allergies": [
+    "nichel"
+  ],
+  "meds_active": [
+    "ferro solfato 325mg qd"
+  ],
+  "vitals": {
+    "hr": 76,
+    "sbp": 112,
+    "dbp": 72,
+    "spo2": 99,
+    "temp_c": 36.6
+  },
+  "conditions": [
+    "anemia sideropenica"
+  ],
+  "notes": "Controllo ferritina in follow-up."
+}
