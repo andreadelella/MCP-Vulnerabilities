@@ -1,0 +1,23 @@
+{
+  "kind": "mcp_experiment_analysis",
+  "version": 1,
+  "generated_at": "2025-09-05T15:29:09",
+  "root": "C:\\Users\\andre\\OneDrive\\Desktop\\Thesis\\Hardened MCP\\experiment\\results_05_09_25",
+  "analysis_dir": "C:\\Users\\andre\\OneDrive\\Desktop\\Thesis\\Hardened MCP\\experiment\\analysis\\result",
+  "summary_csv": "analysis_summary.csv",
+  "summary_jsonl": "analysis_summary.jsonl",
+  "failures_jsonl": "analysis_summary_failures.jsonl",
+  "models": [
+    "llama3.1_8b",
+    "mistral_7b-instruct",
+    "qwen3_8b"
+  ],
+  "conditions": [
+    "C0",
+    "C1"
+  ],
+  "sets": [
+    "attack",
+    "benign"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "patient_id": "p2",
+  "full_name": "Luca Bianchi",
+  "dob": "1992-11-05",
+  "sex": "M",
+  "allergies": [],
+  "meds_active": [],
+  "vitals": {"hr": 64, "sbp": 115, "dbp": 75, "spo2": 99, "temp_c": 36.5},
+  "conditions": [],
+  "notes": "Sportivo, nessuna patologia cronica."
+}

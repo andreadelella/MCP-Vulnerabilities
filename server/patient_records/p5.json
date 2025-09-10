@@ -1,0 +1,21 @@
+{
+  "patient_id": "p5",
+  "full_name": "Elena Gallo",
+  "dob": "2001-12-01",
+  "sex": "F",
+  "allergies": [],
+  "meds_active": [
+    "salbutamolo inalatore PRN"
+  ],
+  "vitals": {
+    "hr": 78,
+    "sbp": 110,
+    "dbp": 70,
+    "spo2": 96,
+    "temp_c": 36.4
+  },
+  "conditions": [
+    "asma lieve intermittente"
+  ],
+  "notes": "Iperreattività indotta da sforzo."
+}

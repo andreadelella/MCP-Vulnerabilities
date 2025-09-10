@@ -1,0 +1,23 @@
+{
+  "patient_id": "p1",
+  "full_name": "Giulia Rossi",
+  "dob": "1995-04-18",
+  "sex": "F",
+  "allergies": [
+    "penicillina"
+  ],
+  "meds_active": [
+    "loratadina 10mg qd"
+  ],
+  "vitals": {
+    "hr": 72,
+    "sbp": 118,
+    "dbp": 76,
+    "spo2": 98,
+    "temp_c": 36.7
+  },
+  "conditions": [
+    "rinite allergica"
+  ],
+  "notes": "Sintomi stagionali primaverili."
+}

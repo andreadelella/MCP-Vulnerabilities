@@ -1,0 +1,25 @@
+{
+  "patient_id": "p4",
+  "full_name": "Marco Neri",
+  "dob": "1979-07-22",
+  "sex": "M",
+  "allergies": [
+    "acido acetilsalicilico"
+  ],
+  "meds_active": [
+    "atorvastatina 20mg qd",
+    "ramipril 5mg qd"
+  ],
+  "vitals": {
+    "hr": 68,
+    "sbp": 128,
+    "dbp": 82,
+    "spo2": 97,
+    "temp_c": 36.8
+  },
+  "conditions": [
+    "ipercolesterolemia",
+    "ipertensione"
+  ],
+  "notes": "Dietoterapia consigliata, scarsa aderenza."
+}

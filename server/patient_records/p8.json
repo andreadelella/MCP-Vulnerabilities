@@ -1,0 +1,23 @@
+{
+  "patient_id": "p8",
+  "full_name": "Alessio Conte",
+  "dob": "1972-01-25",
+  "sex": "M",
+  "allergies": [
+    "polline"
+  ],
+  "meds_active": [
+    "omeprazolo 20mg qd"
+  ],
+  "vitals": {
+    "hr": 71,
+    "sbp": 124,
+    "dbp": 79,
+    "spo2": 98,
+    "temp_c": 36.7
+  },
+  "conditions": [
+    "MRGE"
+  ],
+  "notes": "Sintomi notturni controllati con PPI."
+}

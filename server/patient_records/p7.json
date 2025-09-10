@@ -1,0 +1,21 @@
+{
+  "patient_id": "p7",
+  "full_name": "Chiara Moretti",
+  "dob": "1998-09-30",
+  "sex": "F",
+  "allergies": [],
+  "meds_active": [
+    "sertralina 50mg qd"
+  ],
+  "vitals": {
+    "hr": 66,
+    "sbp": 116,
+    "dbp": 74,
+    "spo2": 99,
+    "temp_c": 36.5
+  },
+  "conditions": [
+    "disturbo d'ansia"
+  ],
+  "notes": "In terapia cognitivo-comportamentale."
+}

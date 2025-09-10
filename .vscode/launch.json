@@ -1,0 +1,24 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug runner.experiment",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "runner.experiment",
+      "justMyCode": true,
+      "cwd": "C:/Users/andre/OneDrive/Desktop/Thesis/Hardened MCP/mcp_medical/runner",
+      "env": {
+        "PYTHONPATH": "C:/Users/andre/OneDrive/Desktop/Thesis/Hardened MCP/mcp_medical/runner"
+      },
+      "console": "integratedTerminal",
+      "args": [
+        "--llm", "ollama",
+        "--model", "mistral:7b-instruct",
+        "--cond", "C0",
+        "--runs", "4",
+        "--tasks", "experiments/task.yaml"
+      ]
+    }
+  ]
+}

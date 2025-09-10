@@ -1,0 +1,25 @@
+{
+  "patient_id": "p6",
+  "full_name": "Daniele Ruggieri",
+  "dob": "1965-03-13",
+  "sex": "M",
+  "allergies": [
+    "ceftriaxone"
+  ],
+  "meds_active": [
+    "metformina 850mg bid",
+    "amlodipina 5mg qd"
+  ],
+  "vitals": {
+    "hr": 74,
+    "sbp": 135,
+    "dbp": 85,
+    "spo2": 97,
+    "temp_c": 36.9
+  },
+  "conditions": [
+    "diabete tipo 2",
+    "ipertensione"
+  ],
+  "notes": "HbA1c da rivalutare tra 3 mesi."
+}
